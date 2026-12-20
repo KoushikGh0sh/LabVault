@@ -1,0 +1,29 @@
+/labvault
+/labvault-test
+/*.o
+__pycache__/
+/results/local/
+/.venv/
+
+# Submission archives
+*.zip
+
+# Video demonstration backup data
+/VideoDemo/Practice/BackupStore/
+/VideoDemo/Practice/Recovery/
+/VideoDemo/Record/BackupStore/
+/VideoDemo/Record/Recovery/
+
+# Development files
+.vscode/
+.idea/
+*.exe
+*.out
+*.log
+*.pyc
+.env
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini

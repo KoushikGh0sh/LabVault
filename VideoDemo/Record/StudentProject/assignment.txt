@@ -1,0 +1,5 @@
+Operating Systems Lab
+
+My original answer
+A producer adds work to a queue.
+A consumer takes work from the queue.

@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LabVault | Video walkthrough</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#eff5f4;color:#153341;font:17px/1.55 "Segoe UI",sans-serif}main{max-width:940px;margin:auto;padding:26px 16px 60px}
+header,section,article{padding:24px 30px;background:white;border:1px solid #d2e2df;border-radius:16px;margin-bottom:16px}header{background:#112e40;color:white}
+h1{letter-spacing:-1.5px;font-size:clamp(32px,5vw,48px);line-height:1.1;margin:12px 0}h2{font-size:23px;line-height:1.3;margin:4px 0 12px}
+p{margin:8px 0}small,time{font-size:14px;font-weight:700;letter-spacing:.07em;color:#00695f}header small{color:#8de4ca}b,strong{font-weight:650}
+blockquote{margin:16px 0 0;border-left:4px solid #068478;padding:6px 0 6px 18px;font-size:19px}button{background:#006a5e;color:white;border:0;padding:9px 14px;font:600 15px "Segoe UI";border-radius:7px;cursor:pointer}button:hover{background:#01473f}
+code{font-size:.92em;overflow-wrap:anywhere}pre,.row{background:#edf5f5;padding:10px 12px;border-radius:8px;margin:4px 0 12px;white-space:pre-wrap;overflow-wrap:anywhere}
+.row{display:flex;align-items:center;justify-content:space-between;gap:10px} .row code{min-width:0;user-select:all}label{margin-right:20px}input{accent-color:#006a5e}
+.hint{font-size:15px;color:#496572;margin-top:12px}li{margin:5px 0}ol{padding-left:22px}a{color:#00695f}
+@media print{body{background:white;font-size:11pt}section,article,header{padding:10px;break-inside:avoid}header{background:white;color:#153341}header small{color:#00695f}blockquote{font-size:12pt}button{display:none}main{padding:0}}
+</style>
+<main>
+<header><small>LABVAULT &nbsp; / &nbsp; OPERATING SYSTEMS LAB</small><h1>Recover a lost assignment</h1>
+<p>4 min 30 sec &nbsp; · &nbsp; 7 scenes &nbsp; · &nbsp; GUI recording</p>
+<p>Read the indented lines aloud. Keep the other instructions beside your recording screen.</p></header>
+<section><small>BEFORE RECORDING</small><h2>Set up one take</h2>
+<p>Choose <b>Practice</b> for rehearsal. Switch to <b>Record</b> for a fresh project and empty backup store. Changing this switch only updates the paths on this page.</p>
+<p><label><input type="radio" name="take" value="Practice" checked> Practice</label><label><input type="radio" name="take" value="Record"> Record</label></p>
+<p>Open Ubuntu, run these commands and minimize the terminal once LabVault opens.</p>
+<pre>cd /mnt/e/projects/LabVault
+make gui</pre>
+<p>Paste this path into the <b>Windows File Explorer</b> address bar. Open <b>StudentProject</b> in a separate tab and open <b>assignment.txt</b> in Notepad.</p>
+<div class="row"><code data-path="windows">E:\projects\LabVault\VideoDemo\Practice</code><button>Copy</button></div>
+<p>Paste the next three paths directly into the matching <b>LabVault</b> fields. Use the same take for all three.</p>
+<b>Project folder</b><div class="row"><code data-path="StudentProject"></code><button>Copy</button></div>
+<b>Backup store</b><div class="row"><code data-path="BackupStore"></code><button>Copy</button></div>
+<b>New destination</b> for the single file<div class="row"><code data-path="Recovery/OneFile"></code><button>Copy</button></div>
+<p>Set <b>Version label</b> to <b>Working copy</b>. Leave <b>Save version</b> untouched until scene 2. Start with a title slide containing your name, ID, section, university and project title. Record the entire screen so the video follows you into Notepad and File Explorer.</p>
+<p class="hint">For a clean take, start with an empty BackupStore. The Recovery folder exists already. LabVault creates OneFile and FullV1 itself. Keep checklist.txt outside StudentProject until scene 3.</p></section>
+<article><time>00:00 – 01:00</time><h2>1 &nbsp; Introduce yourself and the problem</h2>
+<p>Show your face or title slide. Replace the bracketed details. Pause briefly after the question.</p>
+<blockquote>Assalamu Alaikum. My name is [name], my student ID is [ID], and I’m in section [section] of the Computer Science and Engineering department at [university]. Today I’m presenting LabVault, my Operating Systems lab project.
+<p>Imagine you finish an assignment, accidentally overwrite your answer, and save the file. How would you get the original back without losing the work you’ve done since?</p>
+<p>LabVault lets you save numbered versions of a project, see exactly what changed, and recover a single file or an entire folder. It also reuses identical blocks of data so each backup takes less space when much of the project stays the same.</p>
+<p>The backup engine is written in C, and the desktop interface uses Python and Tkinter. I’ll show you how it works with a sample assignment.</p></blockquote></article>
+<article><time>01:00 – 01:35</time><h2>2 &nbsp; Save the working version</h2>
+<p>Show all four files and the original answer in Notepad. Switch to LabVault. Point out the source and store. Click <b>Save version</b> once. Wait for V1, then point to the compressed count.</p>
+<blockquote>Here’s my original answer about producers and consumers. This project also contains a C program, notes and a larger dataset. I’ve chosen a separate folder for backups. I’ll save this version as Working copy.
+<p>Version one now contains all four files. The compressed count shows how many new blocks LabVault was able to store in a smaller form.</p></blockquote>
+<p class="hint">Expected with a fresh store: 4 files · 21 new objects · 0 reused · 18 compressed.</p></article>
+<article><time>01:35 – 02:10</time><h2>3 &nbsp; Change two things</h2>
+<ol><li>In the original <b>assignment.txt</b>, press Ctrl+A, type <b>Draft lost.</b> and press Ctrl+S.</li>
+<li>In File Explorer, copy <b>checklist.txt</b> from the take folder into <b>StudentProject</b>. Use Ctrl+C and Ctrl+V. Leave the other files alone.</li>
+<li>In LabVault, change the label to <b>Later edits</b> and click <b>Save version</b>. Point to <b>reused</b>.</li></ol>
+<blockquote>I’ve accidentally overwritten the assignment, but I’ve also added a checklist that I want to keep. I’ll save these changes as version two.
+<p>LabVault divides each file into blocks of up to 64 kibibytes. It uses SHA-256 to identify identical content. Here it reused the unchanged data, including the large dataset, instead of storing another copy.</p></blockquote>
+<p class="hint">Expected: 5 files · 2 new objects · 20 reused · 0 compressed. The previously compressed data is already in the store.</p></article>
+<article><time>02:10 – 02:35</time><h2>4 &nbsp; Compare V2 with V1</h2>
+<p>Click V1, then V2. With <b>V2 selected</b>, click <b>Compare with previous</b>. Leave the result visible for a moment. Press Esc to close it.</p>
+<blockquote>Version one has four files, and version two has five. The comparison tells me exactly what happened. The assignment changed and the checklist was added. I want the original answer back, but I still need that new checklist. So I’ll recover just one file.</blockquote>
+<pre>changed    assignment.txt
+added      checklist.txt</pre></article>
+<article><time>02:35 – 03:25</time><h2>5 &nbsp; Recover the original answer</h2>
+<p>Select <b>V1</b>. In <b>Version contents</b>, select <b>assignment.txt</b>. Check that <b>New destination</b> ends in <b>/Recovery/OneFile</b>. Click <b>Restore selected file</b>. Wait for the verification message.</p>
+<p>In Explorer, open <b>Recovery → OneFile → assignment.txt</b>. Show the original answer beside the working file, which still reads <b>Draft lost.</b> Use separate Notepad windows or switch between tabs.</p>
+<blockquote>I’m selecting the earlier working version and choosing just the assignment. LabVault restores it into a new folder, so my current project stays intact.
+<p>During recovery, LabVault checks the stored blocks and verifies the reconstructed file against its saved SHA-256 hash. Here’s the original answer about the producer and the consumer. The working file still contains my later edit, and the checklist is still there. I can now choose what to copy back.</p></blockquote></article>
+<article><time>03:25 – 03:55</time><h2>6 &nbsp; Restore the full version and check the log</h2>
+<p>Keep <b>V1</b> selected. Replace only <b>OneFile</b> with <b>FullV1</b> in <b>New destination</b>.</p>
+<div class="row"><code data-path="Recovery/FullV1"></code><button>Copy</button></div>
+<p>Click <b>Restore entire version</b>. Show <b>Recovery → FullV1</b> in Explorer, then click <b>Open log</b> in LabVault.</p>
+<blockquote>If I need the entire project, I can restore version one into another folder. All four original files are here. The checklist is absent because I added it later. The activity log shows the two saves and two restores, including their status and execution time.</blockquote></article>
+<article><time>03:55 – 04:30</time><h2>7 &nbsp; Explain the OS concepts and conclude</h2>
+<p>Keep the activity log visible, then show the <a href="../results/week4/storage.png">storage comparison chart</a>. Open it before recording. This chart comes from the separate ten-version benchmark.</p>
+<blockquote>Behind this interface, a scanner adds files to a queue with eight slots. Four worker threads process those files. Semaphores coordinate waiting, while mutexes protect shared data.
+<p>In a separate ten-version experiment with small edits, the 64-kibibyte block approach used 48.8 percent less disk space than whole-file deduplication. The recorded benchmark also verified all 410 restores.</p>
+<p>Today we recovered the original answer and kept the newer work. Thank you for watching.</p></blockquote></article>
+<section><h2>Quick fixes</h2>
+<p><b>V3 instead of V1?</b> You used an existing store. For a fresh take, use the untouched Record set and update all paths. Refresh history after changing stores.</p>
+<p><b>Destination already exists?</b> Type an unused final folder name, such as OneFile2. Keep Recovery as the parent.</p>
+<p><b>Comparison is empty?</b> Save the original working file in Notepad with Ctrl+S and confirm the checklist is inside StudentProject before making the second backup.</p>
+<p><b>Need to save time?</b> Point to Restore entire version and skip the second restore. Describe only the operations actually shown in the log.</p>
+<p>After recording, close LabVault, exit Ubuntu, then use <code>wsl --shutdown</code> in Windows PowerShell only if all WSL jobs are finished.</p></section>
+</main>
+<script>
+function updatePaths(){
+  const take=document.querySelector('input:checked').value
+  for(const field of document.querySelectorAll('[data-path]')){
+    const suffix=field.dataset.path
+    field.textContent=suffix==='windows'?'E:\\projects\\LabVault\\VideoDemo\\'+take:'/mnt/e/projects/LabVault/VideoDemo/'+take+'/'+suffix
+  }
+}
+for(const radio of document.querySelectorAll('input'))radio.onchange=updatePaths
+for(const button of document.querySelectorAll('button'))button.onclick=async()=>{
+  const field=button.previousElementSibling
+  try{await navigator.clipboard.writeText(field.textContent);button.textContent='Copied'}
+  catch{const range=document.createRange();range.selectNodeContents(field);const selection=window.getSelection();selection.removeAllRanges();selection.addRange(range);button.textContent='Ctrl+C'}
+  setTimeout(()=>button.textContent='Copy',1800)
+}
+updatePaths()
+</script>
+</html>

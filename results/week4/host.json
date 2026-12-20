@@ -1,0 +1,10 @@
+{
+  "kernel": "6.18.58.1-microsoft-standard-WSL2",
+  "cpu": "Intel(R) Core(TM) i5-9600K CPU @ 3.70GHz",
+  "threads": 6,
+  "python": "3.14.4",
+  "trials": 5,
+  "fs": "ext4",
+  "temp": "/var/tmp",
+  "compiler": "gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0"
+}
