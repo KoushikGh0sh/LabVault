@@ -2,6 +2,15 @@
 
 LabVault saves a local project folder as numbered recovery points. You can restore
 one file or a whole version into a fresh folder and keep the working copy intact.
+
+## Video demo
+
+Watch the full LabVault walkthrough (6:02).
+
+https://github.com/user-attachments/assets/e7d77c06-fc38-450c-9e2f-4d9bdf16b7b4
+
+## How backups work
+
 New saves use 64 KiB blocks, four workers, eight queue slots and selective
 compression with a 10% minimum saving.
 The parallel engine reads every file
